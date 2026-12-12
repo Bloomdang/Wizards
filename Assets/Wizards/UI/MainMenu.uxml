@@ -1,0 +1,32 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Common.uss" />
+    <ui:Style src="MainMenu.uss" />
+    <ui:VisualElement name="menuRoot" class="screen" picking-mode="Ignore">
+        <ui:VisualElement name="mainPanel" class="menu-panel">
+            <ui:Label text="WIZARDS" class="game-title" />
+            <ui:Label text="Tên game tạm" class="game-subtitle" />
+            <ui:Button name="playButton" text="Chơi" class="menu-button menu-button-primary" />
+            <ui:Button name="helpButton" text="Cách chơi" class="menu-button" />
+            <ui:Button name="soundButton" text="Âm thanh: bật" class="menu-button" />
+            <ui:Button name="quitButton" text="Thoát" class="menu-button" />
+            <ui:Label name="recordLabel" class="record-label" />
+        </ui:VisualElement>
+        <ui:VisualElement name="helpPanel" class="menu-panel hidden">
+            <ui:Label text="Cách chơi" class="result-title" />
+            <ui:Label text="WASD hoặc phím mũi tên: di chuyển." class="help-text" />
+            <ui:Label text="Click chuột trái: chém một đòn theo hướng con trỏ. Giữ chuột không đánh tiếp." class="help-text" />
+            <ui:Label text="Kỹ năng tầm xa tự kích hoạt, tối đa 3 loại mỗi ván." class="help-text" />
+            <ui:Label text="Nhặt tinh thể xanh để lấy exp. Đầy thanh sẽ được chọn 1 trong 3 thẻ." class="help-text" />
+            <ui:Label text="Vùng đỏ trên mặt đất là đòn của boss, hãy né ra ngoài." class="help-text" />
+            <ui:Label text="Esc: tạm dừng. M: bật tắt âm thanh." class="help-text" />
+            <ui:Button name="helpBackButton" text="Quay lại" class="menu-button help-back" />
+        </ui:VisualElement>
+        <ui:VisualElement name="resultPanel" class="menu-panel hidden">
+            <ui:Label text="BẠN ĐÃ GỤC NGÃ" class="result-title" />
+            <ui:VisualElement name="resultList" class="result-list" />
+            <ui:VisualElement name="resultSkills" class="result-skills" />
+            <ui:Button name="againButton" text="Chơi lại" class="menu-button menu-button-primary" />
+            <ui:Button name="resultMenuButton" text="Về menu" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

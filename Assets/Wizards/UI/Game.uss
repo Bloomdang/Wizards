@@ -1,0 +1,294 @@
+.stats-panel {
+    position: absolute;
+    left: 16px;
+    top: 16px;
+    padding: 8px 18px;
+    border-radius: 6px;
+    background-color: var(--panel);
+}
+
+.time-label {
+    color: white;
+    font-size: 27px;
+    -unity-font-style: bold;
+}
+
+.stats-row {
+    flex-direction: row;
+}
+
+.stat-label {
+    margin-right: 18px;
+    color: var(--text-dim);
+    font-size: 15px;
+}
+
+.hint-label {
+    position: absolute;
+    right: 18px;
+    top: 16px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+}
+
+.top-center {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 10px;
+    align-items: center;
+}
+
+.boss-panel {
+    width: 560px;
+    align-items: center;
+}
+
+.boss-name {
+    color: rgb(255, 217, 201);
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+
+.bar {
+    justify-content: center;
+    border-width: 2px;
+    border-color: rgba(0, 0, 0, 0.85);
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.bar-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 100%;
+}
+
+.bar-label {
+    color: white;
+    font-size: 13px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.boss-bar {
+    align-self: stretch;
+    height: 20px;
+}
+
+.boss-fill {
+    background-color: rgb(216, 50, 42);
+}
+
+.boss-timer {
+    color: rgb(255, 176, 154);
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+
+.banner {
+    margin-top: 80px;
+    color: var(--gold-light);
+    font-size: 46px;
+    -unity-font-style: bold;
+}
+
+.tutorial {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 190px;
+    color: white;
+    font-size: 19px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.bottom-center {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 44px;
+    align-items: center;
+}
+
+.skill-row {
+    flex-direction: row;
+    margin-bottom: 12px;
+}
+
+.skill-slot {
+    width: 54px;
+    height: 54px;
+    margin: 0 6px;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-cooldown {
+    color: white;
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+
+.skill-level {
+    position: absolute;
+    right: -6px;
+    bottom: -4px;
+    color: white;
+    font-size: 12px;
+    -unity-font-style: bold;
+}
+
+.health-bar {
+    width: 330px;
+    height: 22px;
+}
+
+.health-fill {
+    background-color: rgb(239, 106, 36);
+}
+
+.health-fill-low {
+    background-color: rgb(255, 53, 36);
+}
+
+.experience-row {
+    position: absolute;
+    left: 12px;
+    right: 18px;
+    bottom: 8px;
+    flex-direction: row;
+    align-items: center;
+}
+
+.level-badge {
+    width: 48px;
+    height: 48px;
+    margin-right: 6px;
+    border-width: 3px;
+    border-color: rgb(183, 164, 255);
+    border-radius: 24px;
+    background-color: rgb(43, 30, 85);
+    color: white;
+    font-size: 21px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.experience-bar {
+    flex-grow: 1;
+    height: 13px;
+}
+
+.experience-fill {
+    background-color: rgb(183, 164, 255);
+}
+
+.damage-tint {
+    background-color: rgb(200, 0, 0);
+    opacity: 0;
+}
+
+.level-up-text {
+    position: absolute;
+    width: 400px;
+    margin-left: -200px;
+    margin-top: -40px;
+    color: rgb(255, 224, 122);
+    font-size: 46px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+.overlay {
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(6, 7, 12, 0.62);
+}
+
+.overlay-title {
+    color: white;
+    font-size: 44px;
+    -unity-font-style: bold;
+}
+
+.overlay-subtitle {
+    margin-bottom: 34px;
+    color: var(--text-dim);
+    font-size: 18px;
+}
+
+.card-row {
+    flex-direction: row;
+}
+
+.card {
+    width: 270px;
+    height: 350px;
+    margin: 0 16px;
+    padding: 24px 22px 14px 22px;
+    align-items: center;
+    border-width: 2px;
+    border-radius: 8px;
+    background-color: rgb(27, 25, 35);
+    transition-duration: 0.12s;
+}
+
+.card:disabled {
+    opacity: 0.7;
+}
+
+.card:hover {
+    background-color: rgb(44, 40, 56);
+    translate: 0 -8px;
+}
+
+.card-icon {
+    width: 74px;
+    height: 74px;
+    margin-bottom: 12px;
+}
+
+.card-group {
+    font-size: 15px;
+    -unity-font-style: bold;
+}
+
+.card-name {
+    margin-bottom: 8px;
+    color: white;
+    font-size: 24px;
+    -unity-font-style: bold;
+}
+
+.card-description {
+    flex-grow: 1;
+    color: rgb(214, 207, 191);
+    font-size: 16px;
+    white-space: normal;
+    -unity-text-align: upper-center;
+}
+
+.card-value {
+    margin-bottom: 10px;
+    color: rgb(141, 255, 160);
+    font-size: 26px;
+    -unity-font-style: bold;
+}
+
+.card-progress {
+    margin-bottom: 8px;
+    color: var(--text-dim);
+    font-size: 14px;
+}
+
+.card-key {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 13px;
+}
+
+.pause-title {
+    margin-bottom: 30px;
+}

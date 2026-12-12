@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0be24586cf627948a3a8908bf6ca04e, type: 3}
+  m_Name: Boss
+  m_EditorClassIdentifier: Assembly-CSharp::Wizards.EnemyDefinition
+  displayName: Boss
+  prefab: {fileID: 6799293764120699880, guid: c02eb8a72442aea4eaef2dd35c615f5e, type: 3}
+  color: {r: 0.5568628, g: 0.101960786, b: 0.101960786, a: 1}
+  health: 900
+  speed: 2.9
+  damage: 24
+  experience: 40
+  knockbackTaken: 0.08
+  appearsAfter: 0
+  spawnWeight: 0

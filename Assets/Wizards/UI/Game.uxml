@@ -1,0 +1,56 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="Common.uss" />
+    <ui:Style src="Game.uss" />
+    <ui:VisualElement name="gameRoot" class="screen" picking-mode="Ignore">
+        <ui:VisualElement name="worldOverlay" class="screen" picking-mode="Ignore" />
+        <ui:VisualElement name="damageTint" class="screen damage-tint" picking-mode="Ignore" />
+        <ui:VisualElement name="hud" class="screen" picking-mode="Ignore">
+            <ui:VisualElement class="stats-panel" picking-mode="Ignore">
+                <ui:Label name="timeLabel" text="00:00" class="time-label" picking-mode="Ignore" />
+                <ui:VisualElement class="stats-row" picking-mode="Ignore">
+                    <ui:Label name="killsLabel" text="Diệt 0" class="stat-label" picking-mode="Ignore" />
+                    <ui:Label name="enemiesLabel" text="Quái 0" class="stat-label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:Label name="hintLabel" text="Esc: tạm dừng   M: âm thanh" class="hint-label outlined" picking-mode="Ignore" />
+            <ui:VisualElement class="top-center" picking-mode="Ignore">
+                <ui:VisualElement name="bossPanel" class="boss-panel hidden" picking-mode="Ignore">
+                    <ui:Label name="bossName" text="BOSS 1" class="boss-name outlined" picking-mode="Ignore" />
+                    <ui:VisualElement class="bar boss-bar" picking-mode="Ignore">
+                        <ui:VisualElement name="bossFill" class="bar-fill boss-fill" picking-mode="Ignore" />
+                        <ui:Label name="bossHealth" class="bar-label" picking-mode="Ignore" />
+                    </ui:VisualElement>
+                </ui:VisualElement>
+                <ui:Label name="bossTimer" class="boss-timer outlined hidden" picking-mode="Ignore" />
+                <ui:Label name="banner" class="banner outlined hidden" picking-mode="Ignore" />
+            </ui:VisualElement>
+            <ui:Label name="tutorial" text="WASD để di chuyển, click chuột trái để chém theo hướng con trỏ" class="tutorial outlined" picking-mode="Ignore" />
+            <ui:VisualElement class="bottom-center" picking-mode="Ignore">
+                <ui:VisualElement name="skillRow" class="skill-row" picking-mode="Ignore" />
+                <ui:VisualElement class="bar health-bar" picking-mode="Ignore">
+                    <ui:VisualElement name="healthFill" class="bar-fill health-fill" picking-mode="Ignore" />
+                    <ui:Label name="healthLabel" class="bar-label" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement class="experience-row" picking-mode="Ignore">
+                <ui:Label name="levelLabel" text="1" class="level-badge" picking-mode="Ignore" />
+                <ui:VisualElement class="bar experience-bar" picking-mode="Ignore">
+                    <ui:VisualElement name="experienceFill" class="bar-fill experience-fill" picking-mode="Ignore" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Label name="levelUpText" text="LEVEL UP" class="level-up-text outlined hidden" picking-mode="Ignore" />
+        <ui:VisualElement name="levelUpOverlay" class="screen overlay hidden">
+            <ui:Label text="NÂNG CẤP" class="overlay-title" />
+            <ui:Label name="levelUpSubtitle" class="overlay-subtitle" />
+            <ui:VisualElement name="cardRow" class="card-row" />
+        </ui:VisualElement>
+        <ui:VisualElement name="pauseOverlay" class="screen overlay hidden">
+            <ui:Label text="TẠM DỪNG" class="overlay-title pause-title" />
+            <ui:Button name="resumeButton" text="Tiếp tục" class="menu-button menu-button-primary" />
+            <ui:Button name="soundButton" text="Âm thanh: bật" class="menu-button" />
+            <ui:Button name="restartButton" text="Chơi lại từ đầu" class="menu-button" />
+            <ui:Button name="menuButton" text="Về menu" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

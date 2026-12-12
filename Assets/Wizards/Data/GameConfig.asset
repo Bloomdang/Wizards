@@ -1,0 +1,132 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2a489434aa3017408ba9f3286e5609b, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Wizards.GameConfig
+  mapHalfSize: 42
+  playerRadius: 0.55
+  hitInvulnerability: 0.3
+  baseStats:
+  - stat: 0
+    value: 20
+  - stat: 1
+    value: 0.38
+  - stat: 2
+    value: 3.4
+  - stat: 3
+    value: 2.5
+  - stat: 4
+    value: 12
+  - stat: 5
+    value: 2
+  - stat: 6
+    value: 13
+  - stat: 7
+    value: 3
+  - stat: 8
+    value: 2
+  - stat: 9
+    value: 12
+  - stat: 10
+    value: 45
+  - stat: 11
+    value: 22
+  - stat: 12
+    value: 3
+  - stat: 13
+    value: 0.5
+  - stat: 14
+    value: 6.6
+  - stat: 15
+    value: 0
+  - stat: 16
+    value: 2.6
+  - stat: 17
+    value: 100
+  meleeKnockback: 9
+  meleeHalfAngle: 63
+  fireStep: 0.7
+  fireRadius: 0.95
+  burnDuration: 2
+  burnTickInterval: 0.5
+  orbSpinSpeed: 143
+  orbHitCooldown: 0.45
+  orbKnockback: 5
+  summonCooldown: 8
+  soldierLifetime: 7
+  soldierSpeed: 7
+  soldierAttackCooldown: 0.55
+  chainCooldown: 1.5
+  chainRange: 11
+  chainJumpRange: 6.5
+  chainFalloff: 0.78
+  openingEnemies: 6
+  enemyCapStart: 14
+  enemyCapPerSecond: 0.17
+  enemyCapMax: 60
+  spawnIntervalStart: 1
+  spawnIntervalMin: 0.26
+  spawnIntervalDropPerSecond: 0.003
+  minSpawnDistance: 19
+  healthPerMinute: 0.3
+  healthPerMinuteSquared: 0.04
+  damagePerMinute: 0.12
+  speedPerMinute: 0.025
+  boss: {fileID: 11400000, guid: d46a7f4734decf54792de2a80a675a15, type: 2}
+  firstBossTime: 120
+  nextBossDelay: 60
+  bossHealthPerKill: 0.9
+  bossDamagePerKill: 0.25
+  bossSpeedPerKill: 0.06
+  slamRadius: 5
+  slamWindup: 1
+  slamDamageMultiplier: 1.3
+  dashWindup: 0.8
+  dashSpeed: 21
+  dashMaxLength: 16
+  expBase: 2
+  expLinear: 2.2
+  expQuadratic: 0.22
+  maxRangedSkills: 3
+  levelUpTextTime: 1
+  levelUpFadeTime: 0.5
+  levelUpClickGuard: 0.35
+  enemies:
+  - {fileID: 11400000, guid: abed7430d6a10364ea2fa4169a54d403, type: 2}
+  - {fileID: 11400000, guid: d7e4228ad25028043a67576837653467, type: 2}
+  - {fileID: 11400000, guid: 223c0f58517ecda4cb2047c6fc3e4d10, type: 2}
+  skills:
+  - {fileID: 11400000, guid: 8cdc83e7ea8618741968a6c2ed417a39, type: 2}
+  - {fileID: 11400000, guid: 6a834349a519e414a84f22a6f273b8e8, type: 2}
+  - {fileID: 11400000, guid: 60914a2cafa18b841b4d71a2bde4d1ff, type: 2}
+  - {fileID: 11400000, guid: 09942cff0f41df94d8a79394b74529d1, type: 2}
+  - {fileID: 11400000, guid: 57aa2f91918cea348ac97bc0048453fa, type: 2}
+  - {fileID: 11400000, guid: 17838e6bcb0fa644b88dab24796ef33c, type: 2}
+  upgrades:
+  - {fileID: 11400000, guid: 1ef50d5427df0c9478998305e92dba3e, type: 2}
+  - {fileID: 11400000, guid: 2e18606249d73444faa890d5ab05a273, type: 2}
+  - {fileID: 11400000, guid: e0fe792d685ee5c47ba57588702a8216, type: 2}
+  - {fileID: 11400000, guid: 0b30e6e9d0ea0b14c9e50de06ff9594c, type: 2}
+  - {fileID: 11400000, guid: 7fb454ba25d8e104b9f806617341db23, type: 2}
+  - {fileID: 11400000, guid: 7138c3fe8284a7a44b327dfbf6601c00, type: 2}
+  - {fileID: 11400000, guid: 2eb6c94ef38d0dd42b2196cf2a4b4fa9, type: 2}
+  - {fileID: 11400000, guid: cf0047d8e31630a4aa69bb3228b098e0, type: 2}
+  - {fileID: 11400000, guid: 7c47350ae949ef546913becb90c9d10e, type: 2}
+  - {fileID: 11400000, guid: b2c58df3443cd014e98a76722c281a64, type: 2}
+  - {fileID: 11400000, guid: f11003ad2bfcae04db7e14f2d597e1b3, type: 2}
+  - {fileID: 11400000, guid: 39e548bc62217b44890cb6436bef6f81, type: 2}
+  - {fileID: 11400000, guid: ebe10e5446bbb3f4a80c5bb15da76ef7, type: 2}
+  - {fileID: 11400000, guid: 15e13dbde5383304ba20deced9b766a9, type: 2}
+  - {fileID: 11400000, guid: f61f9b7180a2c3d40a8ae754f8d148c6, type: 2}
+  - {fileID: 11400000, guid: f3ca27d1b94b3464da8657cda67e7067, type: 2}
+  - {fileID: 11400000, guid: b645d995d32f89d498317dfdee50bfd9, type: 2}
+  - {fileID: 11400000, guid: f4162ceb13a14b442b4e798d90b4c2a9, type: 2}
