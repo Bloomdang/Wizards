@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d4c0bcb067992e4299553f0adfdbe39, type: 3}
+  m_Name: FireTrail
+  m_EditorClassIdentifier: Assembly-CSharp::Wizards.SkillDefinition
+  id: 1
+  displayName: "\u0110\u01B0\u1EDDng l\u1EEDa"
+  description: "Di chuy\u1EC3n \u0111\u1EC3 l\u1EA1i v\u1EC7t l\u1EEDa sau ch\xE2n,
+    qu\xE1i \u0111i qua s\u1EBD b\u1ECB ch\xE1y."
+  color: {r: 1, g: 0.47843137, b: 0.18039216, a: 1}

@@ -1,0 +1,87 @@
+.menu-panel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 560px;
+    padding: 0 40px 0 76px;
+    justify-content: center;
+    background-color: rgba(5, 4, 10, 0.72);
+}
+
+.game-title {
+    color: var(--gold-light);
+    font-size: 72px;
+    -unity-font-style: bold;
+}
+
+.result-title {
+    color: rgb(255, 122, 98);
+    font-size: 42px;
+    -unity-font-style: bold;
+}
+
+.game-subtitle {
+    margin-bottom: 44px;
+    color: var(--text-dim);
+    font-size: 18px;
+}
+
+.record-label {
+    margin-top: 10px;
+    color: var(--text-dim);
+    font-size: 16px;
+}
+
+.help-text {
+    margin-bottom: 14px;
+    color: var(--text);
+    font-size: 18px;
+    white-space: normal;
+}
+
+.help-back {
+    margin-top: 16px;
+}
+
+.result-list {
+    width: 360px;
+    margin: 22px 0 14px 0;
+}
+
+.result-row {
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.result-name {
+    color: rgb(214, 207, 191);
+    font-size: 19px;
+}
+
+.result-value {
+    color: white;
+    font-size: 20px;
+    -unity-font-style: bold;
+}
+
+.result-skills {
+    flex-direction: row;
+    margin-bottom: 30px;
+}
+
+.result-skill {
+    width: 54px;
+    height: 54px;
+    margin-right: 16px;
+}
+
+.skill-level {
+    position: absolute;
+    right: -6px;
+    bottom: -4px;
+    color: white;
+    font-size: 12px;
+    -unity-font-style: bold;
+}

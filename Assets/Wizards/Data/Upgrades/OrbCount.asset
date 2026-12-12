@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2841b1c7cd1ea3e4c9b0948ef3419ff3, type: 3}
+  m_Name: OrbCount
+  m_EditorClassIdentifier: Assembly-CSharp::Wizards.UpgradeDefinition
+  group: 2
+  stat: 5
+  displayName: "Th\xEAm c\u1EA7u"
+  description: "S\u1ED1 l\u01B0\u1EE3ng c\u1EA7u xoay"
+  operation: 0
+  amount: 1
+  maxLevel: 5
+  decimals: 0
