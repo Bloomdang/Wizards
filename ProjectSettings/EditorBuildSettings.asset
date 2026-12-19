@@ -12,10 +12,10 @@ EditorBuildSettings:
     path: Assets/Wizards/Scenes/Game.unity
     guid: 906abfecc014ac54f852658696a33e84
   - enabled: 1
-    path: Assets/Scenes/MainMenu_Vy.unity
+    path: Assets/WizardPolyArt/Scene/MainMenu_Vy.unity
     guid: 83f2daf671f70aa4487431067ada9acb
   - enabled: 1
-    path: Assets/Scenes/Map_Vy.unity
+    path: Assets/WizardPolyArt/Scene/Map_Vy.unity
     guid: 1055b003cb43d8447ad3d74b710e0cfd
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
